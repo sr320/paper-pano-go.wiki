@@ -6,7 +6,7 @@ Please revise and add your github username adjacent to any section you wish to s
 
 Introduction
 
-## Methods (first section to complete- suggested deadline November 10)  
+**Methods** (first section to complete- suggested deadline November 10)  
 * Libraries
 * Assembly
 * Annotation
