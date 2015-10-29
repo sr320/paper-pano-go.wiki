@@ -18,8 +18,8 @@ Introduction
 Results
 * Libraries
 * Assembly
-    * [blastx SP](https://raw.githubusercontent.com/sr320/paper-pano-go/master/data-results/Geoduck-tranv2_blastx_sprot.tab)
 * Annotation
+    * [blastx SP](https://raw.githubusercontent.com/sr320/paper-pano-go/master/data-results/Geoduck-tranv2_blastx_sprot.tab)
 * Expression
 * CpG analysis
 * SNPs
