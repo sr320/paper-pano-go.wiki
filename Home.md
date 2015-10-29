@@ -10,7 +10,7 @@ Introduction
 * Libraries
 * Assembly
 * Annotation
-** mdelrio1
+   * @mdelrio1
 * Expression
 * CpG analysis
 * SNPs
