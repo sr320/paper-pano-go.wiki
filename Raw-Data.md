@@ -10,4 +10,4 @@ Coming soon, trimmed fastq files..
 ---
 ### Trinity output
 
-* bowtie sam - http://eagle.fish.washington.edu/cnidarian/Geo-trinity/trinity_out_dir/bowtie.nameSorted.sam
+* bowtie sam - http://eagle.fish.washington.edu/cnidarian/Geo-Trinity2/trinity_out_dir/bowtie.nameSorted.sam
