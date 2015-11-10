@@ -11,9 +11,10 @@ Introduction
 * Assembly
 * Annotation
    * @mdelrio1
-   * lacroix54
+   * @lacroix54
 * Expression
 * CpG analysis
+
 * SNPs
 
 
