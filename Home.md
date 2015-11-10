@@ -12,9 +12,10 @@ Introduction
 * Annotation
    * @mdelrio1
    * @lacroix54
+   * @lafarga13 
 * Expression
 * CpG analysis
-
+  * @lafarga13
 * SNPs
 
 
