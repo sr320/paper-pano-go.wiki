@@ -17,7 +17,7 @@ Introduction
 * CpG analysis
   * @lafarga13
 * SNPs
-
+ *@paolabatta
 
 
 Results
