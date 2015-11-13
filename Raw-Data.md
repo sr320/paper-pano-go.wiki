@@ -5,7 +5,7 @@ The data straight off the sequencer is [here](http://owl.fish.washington.edu/nig
 
 Coming soon, trimmed fastq files..
 
-
+@sr320 Do we have the trimmed fastq ready?
 
 ---
 ### Trinity output
