@@ -16,6 +16,13 @@ tldr - Post Trim QC
 * http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/Geo_Pool_F_GGCTAC_L006_R1_001_val_1.fq_fastqc.html
 
 
+**Trimmed fastq files**
+- http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/Geoduck_v3/Geo_Pool_F_GGCTAC_L006_R2_001_val_1.fq
+- http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/Geoduck_v3/Geo_Pool_F_GGCTAC_L006_R1_001_val_2.fq
+- http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/Geoduck_v3/Geo_Pool_M_CTTGTA_L006_R2_001_val_1.fq
+- http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/Geoduck_v3/Geo_Pool_M_CTTGTA_L006_R1_001_val_2.fq
+
+
 ## Female
 
 ```
