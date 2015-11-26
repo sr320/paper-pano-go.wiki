@@ -14,6 +14,8 @@ Introduction
    * @lacroix54
    * @lafarga13 
 * Expression
+   * @Clareliza
+   * @JaviRobles
 * CpG analysis
   * @lafarga13
 * SNPs
@@ -30,4 +32,3 @@ Results
 
 
 Discussion
-
